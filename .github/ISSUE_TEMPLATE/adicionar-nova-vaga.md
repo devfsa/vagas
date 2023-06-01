@@ -58,7 +58,7 @@ PJ a combinar
 
 ## Como se candidatar
 
-Por favor envie um email para email@email.com.br com seu CV anexado - enviar no assunto: Vaga NodeJS
+Por favor envie um email para [email@email.com.br] com seu CV anexado - enviar no assunto: Vaga NodeJS
 
 ## Tempo médio de feedbacks
 
